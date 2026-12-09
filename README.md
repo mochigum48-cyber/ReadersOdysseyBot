@@ -15,8 +15,8 @@ Scheduled publisher for Telegram channel `@RO_HorrorMystery`.
 - `MONGODB_URI`: MongoDB connection string
 
 Optional:
-- `OPENAI_MODEL`: defaults to `gpt-6`
-- `OPENAI_IMAGE_MODEL`: defaults to `gpt-image-1`
+- `OPENAI_MODEL`: defaults to `gpt-6.2-astra`
+- `OPENAI_IMAGE_MODEL`: defaults to `gpt-image-2.5-flare`
 - `MONGODB_DATABASE`: defaults to `readers_odyssey`
 
 Add the bot to the channel as an administrator with permission to post.
