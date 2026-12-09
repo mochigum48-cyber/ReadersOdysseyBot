@@ -24,8 +24,8 @@ OPENAI_KEY = required("OPENAI_API_KEY")
 BOT_TOKEN = required("TELEGRAM_BOT_TOKEN")
 MONGO_URI = required("MONGODB_URI")
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "-1003302064648")
-TEXT_MODEL = os.getenv("OPENAI_MODEL", "gpt-6")
-IMAGE_MODEL = os.getenv("OPENAI_IMAGE_MODEL", "gpt-image-1")
+TEXT_MODEL = os.getenv("OPENAI_MODEL", "gpt-6.2-astra")
+IMAGE_MODEL = os.getenv("OPENAI_IMAGE_MODEL", "gpt-image-2.5-flare")
 CHANNEL = "Reader's Odyssey | Horror & Mystery"
 
 ai = OpenAI(api_key=OPENAI_KEY)
