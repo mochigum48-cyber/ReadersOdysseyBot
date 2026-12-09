@@ -1,0 +1,4 @@
+openai>=2.0.0
+requests>=2.32.0
+pymongo[srv]>=4.10.0
+Pillow>=10.4.0
